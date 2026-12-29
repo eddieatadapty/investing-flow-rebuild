@@ -1,0 +1,50 @@
+{
+  "flows": [
+    {
+      "channel": "YouTube",
+      "headline": "Financial Markets for Everyone, Anywhere",
+      "paywall_opens_on": "Yearly, after their first watchlist is live; first card “App - On the Go”",
+      "note": "asks “What do you want to follow first?” and names the paywall after it: “Your US stocks watchlist, ad-free, wherever you are”"
+    },
+    {
+      "channel": "YouTube",
+      "headline": "Never Miss Any Entry or Exit Point.",
+      "paywall_opens_on": "Yearly, after they create their first gold alert and answer Apple’s notification prompt",
+      "note": "asks “What should we alert you about first?”, Gold first; paywall “Don’t miss the next move on Gold”"
+    },
+    {
+      "channel": "Meta",
+      "headline": "Find Trades Others Can’t",
+      "paywall_opens_on": "Yearly, after three AI picks with the reasons open and the names locked",
+      "note": "the ad’s own question “Only at home, or all over the world?”; proof first: 4.7 from 39K ratings, 50M investors, a member quote on WarrenAI. Today the Meta ads link to the web quiz, not the app"
+    }
+  ],
+  "prices": {
+    "yearly": "$199.99",
+    "monthly": "$18.95",
+    "trial": "none",
+    "source": "US App Store listing, In-App Purchases (“Pro Yearly (Legacy)”, the price the recorded paywall renews at; “Pro Monthly”). Current “Pro Yearly” lists at $229.00"
+  },
+  "today": {
+    "text": "every app install opens on Apple’s notification prompt over “Sign Up for Free”, then the tracking prompt, email, name, password and a 6-digit code; no question and no paywall in onboarding, InvestingPro shows up later in the app",
+    "source": "ScreensDesign recording (US, iOS)"
+  },
+  "asks": [
+    "What do you want to follow first?",
+    "What should we alert you about first?",
+    "Only at home, or all over the world?"
+  ],
+  "paywall": {
+    "headline": "Your US stocks watchlist, ad-free, wherever you are",
+    "uses_answers": true
+  },
+  "rebuild": "each ad opens its own first launch: one question, a first win before any account (a watchlist, a gold alert, three AI picks), an InvestingPro paywall that names what they came for, and “Sign Up for Free” asked for last",
+  "languages": ["EN", "TR"],
+  "ideas": [
+    {"n": 1, "title": "Give the first win before the account", "screen": "First win", "outcome": "CR +10–20%"},
+    {"n": 2, "title": "Ask for notifications when they set an alert", "screen": "First win", "outcome": "CR +5–10%"},
+    {"n": 3, "title": "Let one question name the paywall", "screen": "Paywall", "outcome": "CR +10–15%"},
+    {"n": 4, "title": "Give the year a real saving", "screen": "Paywall", "outcome": "CR +5–10% · ARPU +10–15%"},
+    {"n": 5, "title": "Put your 4.7 by the button", "screen": "Paywall", "outcome": "CR +5–10%"}
+  ]
+}
